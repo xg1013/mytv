@@ -1,0 +1,49 @@
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+*.log
+/.gradle
+/local.properties
+/.idea
+/.externalNativeBuild
+/.cxx
+/build
+/*/build
+/*/build/*
+/*.apk
+/*.ap_
+/open-app
+/*/.gradle
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*~
+.gradle/
+build/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Keys/Secrets
+**/*.jks
+**/*.keystore
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Kotlin
+*.kotlin_module
+
+# Misc
+*.orig
+*.rej
+*~
+.*.swp
